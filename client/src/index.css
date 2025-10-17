@@ -1,0 +1,7 @@
+/* If not using Tailwind, remove these lines or replace with compiled CSS */
+/* Example: import the compiled Tailwind CSS file instead */
+/* @import './tailwind-output.css'; */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
