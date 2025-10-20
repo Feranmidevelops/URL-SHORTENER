@@ -18,9 +18,9 @@ function App() {
         </div>
       </main>
 
-      <footer className="mt-auto text-gray-500 text-sm py-6">
+      {/* <footer className="mt-auto text-gray-500 text-sm py-6">
         Built by feranmiDevelops
-      </footer>
+      </footer> */}
     </div>
   );
 }
